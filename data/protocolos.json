@@ -1,0 +1,29 @@
+[
+  {
+    "classificacao": "baixo",
+    "faixa_probabilidade": "0.00-0.39",
+    "protocolos": [
+      "Manter monitoramento de sinais vitais em rotina assistencial.",
+      "Reavaliar caso haja piora de frequencia cardiaca ou SPO2.",
+      "Registrar orientacoes preventivas e historico clinico simulado."
+    ]
+  },
+  {
+    "classificacao": "moderado",
+    "faixa_probabilidade": "0.40-0.69",
+    "protocolos": [
+      "Priorizar nova avaliacao clinica em curto prazo.",
+      "Acompanhar frequencia cardiaca, SPO2 e disponibilidade de recursos.",
+      "Sugerir teleorientacao e verificacao de sintomas associados."
+    ]
+  },
+  {
+    "classificacao": "alto",
+    "faixa_probabilidade": "0.70-1.00",
+    "protocolos": [
+      "Acionar protocolo de prioridade para avaliacao imediata.",
+      "Encaminhar para suporte assistencial conforme recursos disponiveis.",
+      "Registrar alerta critico e recomendar acompanhamento continuo."
+    ]
+  }
+]
